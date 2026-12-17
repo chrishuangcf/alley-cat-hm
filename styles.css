@@ -56,8 +56,8 @@ h3 { font-size: 24px; line-height: 1.15; margin: 0 0 8px; }
 .kicker { margin: 0 0 14px; color: var(--gold-ink); font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
 .intro { max-width: 46rem; color: var(--body); margin: 0 0 28px; }
 
-.btn, button.store { display: inline-flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; background: var(--ink); color: var(--accent-ink); font: 600 16px/1 var(--sans); padding: 15px 20px; border: 0; border-radius: 14px; cursor: pointer; box-shadow: 0 6px 0 rgba(41, 60, 52, 0.18); }
-button.store svg { width: 20px; height: 20px; }
+.btn, .store { display: inline-flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; background: var(--ink); color: var(--accent-ink); font: 600 16px/1 var(--sans); padding: 15px 20px; border: 0; border-radius: 14px; cursor: pointer; box-shadow: 0 6px 0 rgba(41, 60, 52, 0.18); }
+.store svg { width: 20px; height: 20px; }
 .btn.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--line); box-shadow: none; }
 .btn.ghost:hover { background: var(--bg-raise); }
 
